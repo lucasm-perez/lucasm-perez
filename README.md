@@ -1,16 +1,22 @@
-## Hi there 👋
+# lucasmperez
+Todo lo que es Lucas
+👋 Hola, soy Lucas
+💼 Analista de Datos | SQL · Python · Power BI · Canva
+📊 Especializado en Gestión de proyectos
+🌍 Experiencia en Argentina
 
-<!--
-**lucasm-perez/lucasm-perez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Sobre mí
+🧩 Transformo grandes volúmenes de datos en insights accionables.
+⚡ Experiencia en analítica en tiempo real y monitoreo de KPIs.
+🤖 Automatización de reportes para optimizar procesos y decisiones.
+🌐 Apasionado por los datos, las medidas y cumplir las metas planteadas.
 
-Here are some ideas to get you started:
+🛠️ Habilidades Técnicas
+Programación
+  SQL Python VBA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Business Intelligence & Diseño
+  Power BI Power Query Figma
+
+ETL / Procesamiento
+  Excel | Google Sheets | Power Query

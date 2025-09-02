@@ -20,3 +20,7 @@ Business Intelligence & Diseño
 
 ETL / Procesamiento
   Excel | Google Sheets | Power Query
+
+Contactos
+MAIL: lucasmartin.perez@gmail.com 
+LINKEDIN: www.linkedin.com/in/lucasm-perez-
